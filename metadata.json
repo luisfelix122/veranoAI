@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de alquiler de Verano",
+  "description": "A comprehensive web application for managing the rental of vehicles and tourist equipment. It provides dedicated interfaces for customers, vendors, and administrators to handle browsing, reservations, payments, and system management.",
+  "requestFramePermissions": []
+}
